@@ -1,0 +1,13 @@
+[package]
+name = "sunshine-webrtc-bridge"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0"
+description = "WebRTC bridge plugin for Sunshine game streaming"
+
+[lib]
+name = "sunshine_webrtc"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# Dependencies will be added as needed
